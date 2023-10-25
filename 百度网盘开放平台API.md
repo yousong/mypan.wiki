@@ -51,4 +51,5 @@
 {"errno":10,"path":""} // method=create
 {"errno":-6,"request_id":484236624246183984} // method=ls
 {"errmsg":"Invalid Bduss","errno":-6,"request_id":"484237172657202941"} // method=lsa
+{"errmsg":"pcs meta error","errno":42214,"request_id":"9214843233142057956"}
 ```
