@@ -12,6 +12,8 @@
 
 使用dlink链接下载时，http header `Content-Md5`和`Etag`是数据的md5值
 
+云端md5值，早期即数据的md5值，当前（20231026）为百度自定义的md5值。早期上传的文件，现在使用API取回的md5值与数据的md5值相等
+
 ## 其它
 
 上传接口必须使用https，否则报"no permission"
