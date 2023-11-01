@@ -48,6 +48,7 @@
 {"error_code":31211, "error_msg":"superfile2 upload request, transfer-encoding can't be chunked!"}
 {"error_code":31297, "error_msg":"Poms key is not existing in DDBS"}
 {"error_code":31061,"error_msg":"file already exists","request_id":7061246165165710235}
+{"error_code":31233, "error_msg":"read request body timeout"}
 
 {"errmsg":"用户未登录","errno":-6,"newno":"","request_id":490053300528537920,"server_time":1695802827}
 {"errno":31355,"path":""} // method=create
