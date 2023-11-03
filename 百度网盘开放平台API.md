@@ -52,6 +52,7 @@
 
 {"errmsg":"用户未登录","errno":-6,"newno":"","request_id":490053300528537920,"server_time":1695802827}
 {"errno":31355,"path":""} // method=create
+{"errno":12,"info":[{"errno":111,"path":"\/apps\/mypan\/my30"}],"request_id":189627738926259182} // 猜测：异步任务正执行中，不能新提交任务
 {"errno":10,"path":""} // method=create
 {"errno":-6,"request_id":484236624246183984} // method=ls
 {"errmsg":"Invalid Bduss","errno":-6,"request_id":"484237172657202941"} // method=lsa
